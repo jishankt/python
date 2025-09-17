@@ -48,7 +48,7 @@ body{
 .box{
 
     width: 800px;
-    height: 500px;
+    height: 550px;
     position: relative;
     left:273px;
     top:30px;
@@ -67,7 +67,7 @@ body{
 
 .jishan{
      width: 800px;
-    height: 500px;
+    height: 550px;
     position: relative;
     
     align-items: center;
@@ -152,7 +152,7 @@ button{
     width: 80px;
     height: 30px;
     position: absolute;
-  bottom: 1px;
+  bottom: 20px;
   left: 364px;
 }
 
