@@ -1,4 +1,4 @@
-.main{
+/* .main{
     width: 100%;
     height: 500px; 
     background-image:url('heyy.jpeg');
@@ -9,7 +9,150 @@
 }
 
 .container{
-    width: 100%;
+    width: 80%;
     height: 600px;
-    background-color: rgb(245, 193, 48);
+    margin:10px 10px;
+    
+    background-color: rgb(255, 255, 255);
 }
+
+#id1{
+    position: absolute;
+    left: 100px; */
+
+body{
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+.main{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    width: 100%;
+    height: 700px;
+    
+    
+    
+    background-color: rgb(0, 44, 126);
+    background-image: url(hettt.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+    
+}
+
+.box{
+
+    width: 800px;
+    height: 500px;
+    position: relative;
+    left:273px;
+    top:30px;
+    
+    background-color:rgb(250, 250, 250,0.6);
+    
+    
+    
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 20px;  
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2); 
+    
+
+    
+}
+
+.jishan{
+     width: 800px;
+    height: 500px;
+    position: relative;
+    
+    align-items: center;
+    padding: 57px;
+    right: 14px;
+    
+    
+}
+h3{
+    
+    position: absolute;
+    left: 563px;
+    top:85px;
+    
+    z-index: 1;
+    
+    
+    
+}
+
+h1{
+    position: relative;
+    left:558px;
+    top:25px;
+    color: aliceblue;
+    text-shadow: black;
+    margin-top: 0;
+    
+}
+
+
+.jishan td {
+    padding:5px;
+}
+
+#idw{
+    float: right;
+    width: 250px;
+    text-align: right;
+    
+}
+
+.jishan td input{
+     float: left;
+    margin-left: 10px;
+    margin-bottom: 0px;
+    border-radius: 5px;
+    
+
+}
+
+.jishan td textarea {
+    float: left;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+.jishan td select{
+     float: left;
+    margin-left: 10px;
+}
+
+#idd{
+    
+    float: left;
+    position: relative;
+    
+}
+
+
+
+
+/* p::first-line{
+    color: blue;
+}
+
+p::first-letter{
+    color: rgb(179, 255, 0);
+} */
+
+button{
+    width: 80px;
+    height: 30px;
+    position: absolute;
+  bottom: 1px;
+  left: 364px;
+}
+

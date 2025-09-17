@@ -7,31 +7,99 @@
     <title>Document</title>
 </head>
 <body>
-    <div class="main"></div>
-        
-    
-    <div class="container">
+    <div class="main">
+        <h1>SURVEY FORM</h1>
+        <h3>Let us know how we can improve</h3>
 
-    <table>
-        <tr>
-            <td style="float: right;">
-                <label for="">name</label>
-            </td>
-            <td>
-                <input type="text">
-            </td>
-        </tr>
+        <div class="box">
+        <form action="#" method="post">
+            <table class="jishan">
+
                 <tr>
-            <td>
-                <label for="">name</label>
-            </td>
-            <td>
-                <input type="text">
-            </td>
-        </tr>
-    </table>
+                    <td><label id="idw" for="name">*Name</label></td>
+                    <td><input type="text" id="name" name="name" placeholder="Enter the name" required></td>
+                </tr>
+
+                <tr>
+                    <td><label  id="idw" for="email">*Email</label></td>
+                    <td><input type="email" id="email" name="email" placeholder="Enter the email" required></td>
+                </tr>
+
+                <tr>
+                    <td><label id="idw" for="age">*Age</label></td>
+                    <td><input type="number" id="age" name="age" value="18" required></td>
+                </tr>
+
+                <tr>
+                    <td><label  id="idw" for="fileinput">Upload File</label></td>
+                    <td><input type="file" id="fileinput" name="file"></td>
+                </tr>
+
+                <tr>
+                    <td><label id="idw" for="role">Which option best describes your current role?</label></td>
+                    <td>
+                        <select id="role" name="role">
+                            <option>Experienced</option>
+                            <option>Fresher</option>
+                            <option selected disabled>Student</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label id="idw" for="">How likely would you recommend this program to a friend?</label>
+                    </td>
+                    <td>
+                        <input class="ddd" type="radio" id="def" name="recommend" value="Definitely">
+                        <label for="def" id="idd">Definitely</label><br>
+                        <input class="ddd" type="radio" id="maybe" name="recommend" value="Maybe">
+                        <label for="maybe" id="idd">Maybe</label><br>
+                        <input class="ddd" type="radio" id="notsure" name="recommend" value="Not sure">
+                        <label for="notsure" id="idd">Not sure</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label id="idw"  for="like">What do you like most here?</label></td>
+                    <td>
+                        <select id="like" name="like">
+                            <option>Experienced</option>
+                            <option>Fresher</option>
+                            <option selected disabled>Select an option</option>
+                        </select>
+                    </td>
+                </tr>
+
+<tr>
+    <td>
+        <label id="idw" for="frontend">Things to improve in the future (check all that apply)</label>
+    </td>
+    <td>
+        <input type="checkbox" id="frontend" name="improve" value="frontend">
+        <label for="frontend">Front-end projects</label><br>
+
+        <input type="checkbox" id="backend" name="improve" value="backend">
+        <label for="backend">Back-end projects</label><br>
+
+        <input type="checkbox" id="data" name="improve" value="data">
+        <label for="data">Data Visualization</label>
+    </td>
+</tr>
+
+                <tr>
+                    <td><label id="idw"  for="comments">Any Comments or suggestions?</label></td>
+                    <td><textarea id="comments" name="comments" cols="25" rows="3" placeholder="Enter your comment here..."></textarea></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" style="text-align:center;">
+                        <button type="submit">Submit</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+        </div>
     </div>
-    <div class="main"></div>
-    
 </body>
+
 </html>
